@@ -1,4 +1,4 @@
-#  
+#  exclusive my avatar Script is the best my avatar Script, featuring auto-collect and auto-heal. Safe and powerful for all your needs.
 
 
 
